@@ -1,0 +1,50 @@
+{
+  "sourceThreadId": "01a1d8a3-b465-7521-a333-3c12cbfaf7ea",
+  "sourceTitle": "给小红书图片对齐调整建议",
+  "note": "按会话倒序提取相关图像编辑提示词；包含最终浅杏风与早期灰蓝微调记录。",
+  "prompts": [
+    {
+      "turnId": "01a21343-74bd-7211-b906-194b3849450c",
+      "itemId": "exec-83a52be0-0475-4ee0-9539-f8882cd14656",
+      "prompt": "Precise Chinese text correction only. Edit attached poster cover. Replace the FIRST character 三 in the top title 三上语文 with 四, so the complete top line reads exactly 四上语文. Match original bold Songti typeface, size, baseline, deep navy color and location. All other characters, all remaining lines, pale apricot outer border, torn white paper, highlight bar and layout must remain exactly the same. Preserve full canvas aspect ratio. No other edits.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-83a52be0-0475-4ee0-9539-f8882cd14656.png"
+    },
+    {
+      "turnId": "01a21343-74bd-7211-b906-194b3849450c",
+      "itemId": "exec-28337745-0d2c-44c5-8a21-5cd18c76a1fd",
+      "prompt": "Image 1 is edit target, a four-grade Chinese worksheet. Image 2 is style reference for background only. Apply the same very narrow pale apricot outer frame and white torn-paper edges to Image 1. Preserve exact full worksheet content, all Chinese glyphs, colored highlights, table, page number, placement and original A4 portrait aspect ratio 1588:2245. Use the existing white blank margins for the border. Frame occupies outer 2 percent at sides, outer 1.5-3 percent at top and bottom with subtle irregular torn edge. Keep all text sharply legible and unchanged. White sheet interior stays white. No new content.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-28337745-0d2c-44c5-8a21-5cd18c76a1fd.png"
+    },
+    {
+      "turnId": "01a1d8ba-7bd8-7d63-98c0-c288c265a1d4",
+      "itemId": "exec-0cb9e034-c617-47a6-ba3c-c22495480d56",
+      "prompt": "Use case: style-transfer for a precise poster background edit. Image 1 is the only edit target. Image 2 is the border style and exact color reference only; do not copy any of its text. Give Image 1 the same narrow solid pale apricot outer border and white ragged torn-paper silhouette as Image 2, same thickness on all sides, subtle irregular tear along top and bottom and vertical straight sides. Keep white paper texture inside. Preserve every glyph, all five lines, both underlines, exact line positions, and the deep navy, slate blue and pale apricot foreground color scheme already in Image 1. Preserve the pale apricot horizontal highlight under the third line. Preserve 3:4 canvas. No added content or icons. Keep foreground sharply legible.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-0cb9e034-c617-47a6-ba3c-c22495480d56.png"
+    },
+    {
+      "turnId": "01a1d8b7-50ef-7e92-9698-f9a12f0623b0",
+      "itemId": "exec-d529ad80-7668-4780-bf7a-0df7d3bd9595",
+      "prompt": "Use case: precise-object-edit. Recolor only the dusty blue area outside the torn white sheet to a solid light muted warm apricot (#F1D3A6), harmonizing with a navy and apricot cover. Retain 3:4 framing, original content, exact torn-paper outline, white paper, Chinese text, and page number. Sample color in outer corners should be flat consistent warm pale apricot. No text or layout changes.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-d529ad80-7668-4780-bf7a-0df7d3bd9595.png"
+    },
+    {
+      "turnId": "01a1d8b2-80e4-73e3-8d9c-448d19b16ae4",
+      "itemId": "exec-3f0251fd-b723-4c19-9294-f16650692b2d",
+      "prompt": "Use case: precise-object-edit, typography poster palette swap only. Edit the attached cover, preserve its exact full 3:4 framing, typography and every original character and position, whitespace, red underlines' shape, yellow bar's position. Keep the lightly textured off-white paper background exactly. Swap black typography to deep navy charcoal (#202B3C). Swap all bright red typography and underlines to a saturated deep slate blue (#355F88), complementary to the reading worksheets. Swap bright yellow strip to softer pale apricot (#FFDAA2). Use only these color changes. Keep all text exact, no redrawing or extra graphics. Clean smooth text edges.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-3f0251fd-b723-4c19-9294-f16650692b2d.png"
+    },
+    {
+      "turnId": "01a1d8ab-7073-7982-bece-6835be295390",
+      "itemId": "exec-b11b6229-8893-4058-9fa8-1eb0274bac06",
+      "prompt": "Precise recolor edit. Use attached Chinese contents page as the edit target. Change only the outer blue background outside the torn white paper, from vivid cornflower blue to a subtly softer dusty slate-blue, approximately RGB 110,150,197. Keep the irregular torn-paper edge silhouette exactly, preserve all original Chinese text, colors, margins, layout and page number. Keep the 3:4 vertical composition. No additions. The corners should be flat solid slate blue.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-b11b6229-8893-4058-9fa8-1eb0274bac06.png"
+    },
+    {
+      "turnId": "01a1d8ab-7073-7982-bece-6835be295390",
+      "itemId": "exec-da450d1f-987c-41a2-adc7-44d5e01ff427",
+      "prompt": "Precise object edit. Use the attached original Chinese cover as the edit target. The only edit is erasing the five small golden Notes app toolbar icons at the very bottom, replacing them with blank white paper texture like the area immediately above. Preserve the position and scale, white paper texture, and all exact Chinese text, black/red/yellow colors, and whitespace everywhere else. Original tall 3:4 composition. No extra graphics, no additions. The bottom 7 percent must be just clean subtly textured white paper.",
+      "originalSavedPath": "/Users/yangchengxi/.codex/generated_images/01a1d8a3-b465-7521-a333-3c12cbfaf7ea/exec-da450d1f-987c-41a2-adc7-44d5e01ff427.png"
+    }
+  ]
+}
+
