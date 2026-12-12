@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "canvas": { "width": 1800, "height": 2400 },
+  "cover": {
+    "fontFamily": "Heiti SC",
+    "fontFile": "/System/Library/Fonts/STHeiti Medium.ttc",
+    "fontWeight": 700,
+    "lines": [
+      { "key": "grade", "centerX": 900, "centerY": 250, "fontSize": 270, "color": "#000000", "maxWidth": 1200 },
+      { "key": "review", "centerX": 900, "centerY": 690, "fontSize": 220, "color": "#E51C23", "maxWidth": 1200 },
+      { "key": "title", "centerX": 900, "centerY": 1135, "fontSize": 220, "color": "#000000", "maxWidth": 1600 },
+      { "key": "detail", "centerX": 900, "centerY": 1700, "fontSize": 192, "color": "#000000", "maxWidth": 1560 }
+    ],
+    "underline": {
+      "path": "M106 1290 L981 1264 Q1021 1261 997 1282 L728 1325 Q713 1330 751 1324 L1110 1291 Q1158 1286 1127 1308 L1091 1329 Q1073 1341 1128 1339 L1694 1294",
+      "color": "#69DF53",
+      "width": 28
+    }
+  },
+  "inner": {
+    "frame": "inner-frame.svg",
+    "contentBox": { "x": 106, "y": 78, "width": 1588, "height": 2245 },
+    "scalePolicy": "one-shared-scale-for-all-pages-no-upscale",
+    "align": "top-center",
+    "background": "#8CDFF7"
+  }
+}

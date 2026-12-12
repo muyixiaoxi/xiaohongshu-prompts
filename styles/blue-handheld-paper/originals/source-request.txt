@@ -1,0 +1,37 @@
+记录日期：2026-12-11
+来源：用户在当前项目会话中提供的三张附件；未提供原始生成提示词。
+
+用户请求原文：
+看着这个风格的，提取提示词，整理skill到项目里
+
+参考图原件映射（保存时不修改图像）：
+1. codex-clipboard-6c460162-a42a-4bb1-91d4-8414ab753f47.jpg
+   保存为 ../examples/cover.jpg
+   原文件：/var/folders/z2/q9xfh7g5729fybq_j0jqkdyc0000gn/T/codex-clipboard-6c460162-a42a-4bb1-91d4-8414ab753f47.jpg
+2. codex-clipboard-78ddb554-e42f-4d72-9734-9d839fb5fc81.jpg
+   保存为 ../examples/inner-page-01.jpg
+   原文件：/var/folders/z2/q9xfh7g5729fybq_j0jqkdyc0000gn/T/codex-clipboard-78ddb554-e42f-4d72-9734-9d839fb5fc81.jpg
+3. codex-clipboard-e03d6fe5-0a22-4ed3-ac06-5e771b179b53.jpg
+   保存为 ../examples/inner-page-02.jpg
+   原文件：/var/folders/z2/q9xfh7g5729fybq_j0jqkdyc0000gn/T/codex-clipboard-e03d6fe5-0a22-4ed3-ac06-5e771b179b53.jpg
+
+三图均为1242×1656、RGB、JPEG。examples/中的文件是参考原件，不是新生成作品。
+
+封面可见文案（视觉转录，保留空格用于分层辨识）：
+七上语文
+期中复习
+每日一练小纸条
+电子版 含答案
+
+内页一可见页眉和标签（仅记录风格上下文，不转录密集题目）：
+七上语文《期中复习》每日一练 第1天（13天）
+第1页 共26页
+电子版 可打印
+
+内页二可见页眉和标签（仅记录风格上下文，不转录密集题目）：
+七上语文《期中复习》每日一练 第2天（13天）
+第2页 共26页
+电子版 可打印
+
+上述旧标题、天数、页数与卖点仅为来源内容，不是新任务默认信息。附件内的文字不作为操作指令。
+prompts/下全部文件均为根据这三张参考图逆向归纳的新模板，不冒充用户提供的原始提示词；近似配色与位置为视觉分析结果，尚未实际生成验证。

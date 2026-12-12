@@ -1,0 +1,12 @@
+{
+  "name": "xiaohongshu-blue-handheld-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "sharp": "0.35.6"
+  }
+}

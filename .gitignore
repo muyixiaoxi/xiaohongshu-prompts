@@ -2,3 +2,4 @@
 tasks/
 work/
 *.zip
+node_modules/
